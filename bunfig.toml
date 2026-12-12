@@ -1,0 +1,3 @@
+[test]
+# The landing's own tests only (the repo root's bunfig points at ../tests).
+root = "./tests"

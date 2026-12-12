@@ -1,0 +1,27 @@
+{
+  "name": "chatgoldgpt-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "chatgoldgpt.com landing page: a separate front-end service (React + TypeScript, atomic design, three.js stages with Flashi, Web Audio sound and music), built with bun.",
+  "type": "module",
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "serve": "bun run server.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "preview": "bun run scripts/preview.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/sora": "^5.3.0",
+    "@types/bun": "latest",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.186.0",
+    "typescript": "5.7"
+  }
+}

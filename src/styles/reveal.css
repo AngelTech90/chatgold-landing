@@ -1,0 +1,11 @@
+/* Only active when reveal.ts adds .reveal-on; otherwise everything is simply visible. */
+.reveal-on [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 250ms ease-out, transform 250ms ease-out;
+}
+
+.reveal-on [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}

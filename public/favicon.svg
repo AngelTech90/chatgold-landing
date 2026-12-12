@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f1419"/>
+  <g fill="#0f1419" stroke="#b8f048" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <g id="ear-left"><path d="M140 206 L160 112 L226 158 Z"/></g>
+    <g id="ear-right"><path d="M372 206 L352 112 L286 158 Z"/></g>
+    <g id="side-left"><rect x="100" y="236" width="36" height="72" rx="12"/></g>
+    <g id="side-right"><rect x="376" y="236" width="36" height="72" rx="12"/></g>
+    <g id="head"><rect x="128" y="150" width="256" height="240" rx="44"/></g>
+    <g id="forehead" fill="none">
+      <path d="M212 176 L207 198"/>
+      <path d="M256 170 L256 194"/>
+      <path d="M300 176 L305 198"/>
+    </g>
+    <g id="eye-left" fill="none" transform="translate(196 280)">
+      <path d="M16 -18 C16 -28 6 -30 0 -30 C-10 -30 -17 -24 -17 -14 C-17 -4 -8 -2 0 0 C8 2 17 6 17 16 C17 26 9 31 0 31 C-8 31 -16 27 -18 19"/>
+      <path d="M0 -30 L0 30"/>
+    </g>
+    <g id="eye-right" fill="none" transform="translate(316 280)">
+      <path d="M16 -18 C16 -28 6 -30 0 -30 C-10 -30 -17 -24 -17 -14 C-17 -4 -8 -2 0 0 C8 2 17 6 17 16 C17 26 9 31 0 31 C-8 31 -16 27 -18 19"/>
+      <path d="M0 -30 L0 30"/>
+    </g>
+    <g id="smile" fill="none"><path d="M206 336 Q256 380 306 336"/></g>
+  </g>
+</svg>
